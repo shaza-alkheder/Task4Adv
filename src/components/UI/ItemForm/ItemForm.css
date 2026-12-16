@@ -1,0 +1,33 @@
+.product-image-upload {
+    max-width: 547px;
+    height: 209px;
+    background-color: #F8F8FF;
+    border: 1px dashed #384EB74D;
+}
+
+.product-image-upload:hover {
+    border-color: #F4A261;
+}
+
+.custom-label {
+    margin-bottom: 64px !important;
+    color: #6C6C6C !important;
+}
+
+.product-input {
+    height: 44px;
+    border-color: #E5E5E5 !important;
+}
+
+.placeholder-style::placeholder {
+    color: #CDCDCD !important;
+}
+
+
+
+.product-save-button {
+    width: 199px;
+    height: 61px;
+    background-color: #FEAF00 !important;
+    font-size: 32px !important;
+}

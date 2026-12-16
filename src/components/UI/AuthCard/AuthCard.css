@@ -1,0 +1,17 @@
+.auth-card-container {
+    background: linear-gradient(71.17deg, #FEAF00 19.35%, #F8D442 90.12%);
+}
+
+.auth-card {
+    max-width: 476px;
+    box-shadow: 2px 5px 10px 0px #0000001A;
+}
+
+.auth-card-title {
+    font-size: 22px;
+}
+
+.auth-card-description {
+    font-size: 14px;
+    color: #6C6C6C;
+}

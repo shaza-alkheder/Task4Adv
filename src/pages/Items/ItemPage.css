@@ -1,0 +1,23 @@
+.show-item-container {
+    gap: 76px;
+}
+
+.show-item-title {
+    font-size: 60px;
+}
+
+.show-item-image {
+    width: 373px;
+    height: 373px;
+    margin-bottom: 40px;
+    margin-top: 40px;
+}
+
+.show-item-detail {
+    font-size: 60px;
+}
+
+.show-item-price {
+    font-size: 40px;
+    color: #8080808C;
+}
