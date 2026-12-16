@@ -7,6 +7,7 @@ import { useState } from "react"
 const ItemCard = ({ item, deleteItem }: ItemCardPropsInterface) => {
     const navigate = useNavigate()
     const [showDeleteModal, setShowDeleteModal] = useState(false)
+    const [imageDefult, setImageDefult] = useState(item.image)
 
     return (
         <>
@@ -14,12 +15,17 @@ const ItemCard = ({ item, deleteItem }: ItemCardPropsInterface) => {
                 className="item-card border-0 d-block overflow-hidden position-relative"
                 onClick={() => navigate(`/dashboard/items/details/${item.id}`)}
             >
-                <Card.Img
+                {/* <Card.Img
                     src={item.image}
                     alt={item.name}
                     className="item-card-image object-fit-cover"
+                /> */}
+                <Card.Img
+                    src={imageDefult}
+                    alt={item.name}
+                    className="item-card-image object-fit-cover"
+                    onError={() => setImageDefult("/default-image.png")}
                 />
-
                 <div className="item-card-overlay position-absolute d-flex flex-column align-items-center justify-content-center">
                     <h2 className=" text-center mb-5 fw-medium">
                         {item.name}
