@@ -106,19 +106,20 @@ const ItemsPage = () => {
 
             </Row>
             <Row className="justify-content-end ">
-                <Col xs={12} md={8} className="d-flex justify-content-end justify-content-md-end  mt-md-0">
+                <Col xs={12} md={8} className="d-flex justify-content-end justify-content-md-end  mt-md-0 mx-4">
                     <Link
 
                         to="/dashboard/items/add"
-                        className="add-item-button text-white border-0 rounded-1 text-decoration-none d-inline-flex align-items-center justify-content-center fw-medium"                    >
+                        className="add-item-button text-white border-0 rounded-1 text-decoration-none d-inline-flex align-items-center justify-content-center fw-medium "                    >
                         ADD NEW PRODUCT
                     </Link>
 
                 </Col>
             </Row>
-            <Row className="item-grid row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4 justify-content-center">
+
+            <Row className="item-grid ms-0 mx-0 w-100 d-grid">
                 {displayedItems.map(item => (
-                    <Col key={item.id} className="p-0">
+                    <Col key={item.id} className="item-grid-column d-flex justify-content-center p-0">
                         <ItemCard
                             item={item}
                             deleteItem={deleteItem}
@@ -184,20 +185,7 @@ const ItemsPage = () => {
                     </div>
                 )}
             </Row>
-            {/* <Row className="justify-content-center g-4">
-                {items.map(item => (
-                    <Col
-                        key={item.id}
-                        xs="auto"
-                        className="d-flex justify-content-center"
-                    >
-                        <ItemCard
-                            item={item}
-                            deleteItem={deleteItem}
-                        />
-                    </Col>
-                ))}
-            </Row> */}
+
         </Container>
     )
 }
@@ -205,4 +193,4 @@ const ItemsPage = () => {
 export default ItemsPage
 
 
-// width: 664;
+

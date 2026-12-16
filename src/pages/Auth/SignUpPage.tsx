@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react"
 import { Link, useNavigate } from "react-router-dom"
 import type { InputInterface, RegisterInterface } from "../../interfaces"
-import Forms from "../../components/UI/Form/Forms"
 import axios from "axios"
 import AuthCard from "../../components/UI/AuthCard/AuthCard"
 import AuthForm from "../../components/UI/AuthCard/AuthForm"
