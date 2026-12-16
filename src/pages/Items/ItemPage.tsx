@@ -8,7 +8,7 @@ const ItemPage = () => {
 
     return (
         <>
-            <Container fluid className="show-item-container bg-white  d-flex  flex-column">
+            <Container fluid className="show-item-container bg-white  d-flex  flex-column mt-4">
 
                 <Row>
                     <Col>
@@ -38,8 +38,8 @@ const ItemPage = () => {
                         </div>
 
                     </Col>
-                    <Row className="show-item-info align-items-center ">
-                        <Col md={6}>
+                    <Row className="show-item-info align-items-center">
+                        <Col xs={12} xl={5}>
                             <p className="show-item-detail fw-semibold text-black text-capitalize mb-0">
                                 Price:
                                 <span className="show-item-price fw-medium ms-2 text-capitalize">
@@ -48,7 +48,7 @@ const ItemPage = () => {
                             </p>
                         </Col>
 
-                        <Col md={6}>
+                        <Col xs={12} xl={7}>
                             <p className="show-item-detail fw-semibold text-black text-capitalize mb-0">
                                 Added At:
                                 <span className="show-item-price fw-medium ms-2 text-capitalize">
@@ -58,7 +58,7 @@ const ItemPage = () => {
                         </Col>
 
                         <Col xs={12}>
-                            <p className="show-item-detail fw-semibold text-center mb-0  text-black text-capitalize ">
+                            <p className="show-item-detail fw-semibold text-center mb-0 text-black text-capitalize">
                                 Updated At:
                                 <span className="show-item-price fw-medium ms-2 text-capitalize">
                                     {new Date(item.updated_at).toLocaleDateString("en-GB")}

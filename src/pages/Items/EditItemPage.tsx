@@ -69,7 +69,7 @@ const EditItemPage = () => {
     ]
     return (
         <>
-            <Container fluid className="add-item-container d-flex flex-column p-5">
+            <Container fluid className="add-item-container d-flex flex-column p-5 mt-4">
 
                 <Row>
                     <Col>
